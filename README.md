@@ -1,24 +1,25 @@
 # style-guide
 
-Esta skill define o estilo de código para TypeScript, Rust, C, Lua e Bend. Ela também define as regras de escrita ASD-STE100 na língua do usuário.
+This skill defines the code style for TypeScript, Rust, C, Lua, and Bend.
+It also defines the ASD-STE100 writing rules in the user's language.
 
-## Instalação
+## Installation
 
-Clone o repositório na pasta de skills do seu agente:
+Clone the repository into your agent's skills folder:
 
 ```bash
 git clone git@github.com:naoeosavio/style-guide.git ~/.claude/skills/style-guide
 ```
 
-Se o seu agente usa outra pasta, altere o caminho.
+If your agent uses a different folder, change the path.
 
-## Atualização
+## Update
 
 ```bash
 git -C ~/.claude/skills/style-guide pull
 ```
 
-## Estrutura
+## Structure
 
-- `SKILL.md`: as regras principais da skill.
-- `references/`: os detalhes que o agente lê quando precisa.
+- `SKILL.md`: the main skill rules.
+- `references/`: the details the agent reads when needed.
