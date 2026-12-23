@@ -19,6 +19,20 @@ Restart your agent after the installation.
 git clone git@github.com:naoeosavio/style-guide.git ~/.agents/skills/style-guide
 ```
 
+If the folder already exists and contains a `.git` folder, update the folder:
+
+```bash
+git -C ~/.agents/skills/style-guide pull
+```
+
+If the folder exists but contains no `.git` folder, move the folder aside.
+Clone the repository again:
+
+```bash
+mv ~/.agents/skills/style-guide ~/style-guide.bak
+git clone git@github.com:naoeosavio/style-guide.git ~/.agents/skills/style-guide
+```
+
 Claude Code does not read `~/.agents/skills/`.
 Create a link from the Claude folder to the shared folder.
 These commands use macOS or Linux.
@@ -58,6 +72,20 @@ Clone the repository into the project folder of your agent.
 This example uses the shared project folder `.agents/skills/`.
 
 ```bash
+git clone git@github.com:naoeosavio/style-guide.git .agents/skills/style-guide
+```
+
+If the folder already exists and contains a `.git` folder, update the folder:
+
+```bash
+git -C .agents/skills/style-guide pull
+```
+
+If the folder exists but contains no `.git` folder, move the folder aside.
+Clone the repository again:
+
+```bash
+mv .agents/skills/style-guide ./style-guide.bak
 git clone git@github.com:naoeosavio/style-guide.git .agents/skills/style-guide
 ```
 
